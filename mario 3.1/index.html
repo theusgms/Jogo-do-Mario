@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Plataforma Bros</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="game-canvas"></canvas>
+        <div id="score-display">Score: 0</div>
+<!-- NOVO: Elemento para o cronómetro do power-up -->
+        <div id="power-up-timer"></div>
+
+        <div id="start-screen" class="screen">
+            <h1>Super Plataforma Bros</h1>
+            <h2>Uma Aventura em HTML</h2>
+            <button id="start-button" class="button">Iniciar Jogo</button>
+            <p>Use as setas ◄ ► para mover e Espaço para pular.</p>
+        </div>
+
+        <div id="game-over-screen" class="screen">
+            <h1>Fim de Jogo</h1>
+            <button id="restart-button" class="button">Tentar Novamente</button>
+        </div>
+        
+        <div id="level-complete-screen" class="screen">
+            <h1>Fase Concluída!</h1>
+            <h2 id="level-complete-score"></h2>
+            <button id="next-level-button" class="button">Próxima Fase</button>
+        </div>
+
+        <div id="win-screen" class="screen">
+            <h1>Você Venceu!</h1>
+            <h2 id="win-score"></h2>
+            <button id="play-again-button" class="button">Jogar Novamente</button>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.7.77/Tone.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
